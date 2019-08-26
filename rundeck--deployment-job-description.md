@@ -8,3 +8,9 @@
       stop:  Only stops the components"
       copy:  Only propagates the binaries from builds area to IRDuatapps in case of UAT deployment "
       copy_prod:  Only propagates the binaries from IRDuatapps to IRDapps in case of prod deployment"
+
+
+----------------
+**workflow command**
+
+/apps/IRDuatrun/rsu/ldn/uat/ignite-deploy/app -v ${option.version} -a ${option.action} -e ${option.env} -s ${option.stream}
